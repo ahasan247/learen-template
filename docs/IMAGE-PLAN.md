@@ -108,3 +108,17 @@ Extract `Learen-About-Services-Images.zip` into the project root. Six WebP photo
 - `assets/images/services-learning.webp`
 - `assets/images/services-beginner.webp`
 - `assets/images/services-pleasure.webp`
+
+## Batch 09 — Gallery photographs
+
+Extract `Learen-Gallery-Images.zip` into the project root. Nine 456 × 342 (4:3) WebP files correspond to the existing Gallery page and gallery image slots. The shared image loader preserves placeholders if files are missing, and the existing lightbox displays the loaded image. These are AI-generated prototype illustrations, not photographs of real CDIP events. Individual higher-resolution images are recommended for large lightbox previews.
+
+- `assets/images/gallery-1.webp`
+- `assets/images/gallery-2.webp`
+- `assets/images/gallery-3.webp`
+- `assets/images/gallery-4.webp`
+- `assets/images/gallery-5.webp`
+- `assets/images/gallery-6.webp`
+- `assets/images/gallery-7.webp`
+- `assets/images/gallery-8.webp`
+- `assets/images/gallery-9.webp`

@@ -175,7 +175,7 @@
     "aspect_ratio": "6:5",
     "recommended_dimensions": "1440 × 1200",
     "concept": "Small group of adult learners in a modern classroom; subject centered for collage mask.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "504 × 420",
     "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
@@ -185,7 +185,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Group of adult learners participating in a professional training workshop.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "500 × 500",
     "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
@@ -195,7 +195,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Professional trainer mentoring adult learners in a modern training room.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "500 × 500",
     "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
@@ -205,7 +205,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Welcoming educational environment with learners and a teacher.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "500 × 500",
     "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
@@ -215,7 +215,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Adult beginner practicing a new skill with an instructor.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "500 × 500",
     "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
@@ -225,7 +225,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Engaged adult training participants collaborating at a table.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "500 × 500",
     "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
@@ -235,7 +235,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Workshop discussion in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-2.webp",
@@ -243,7 +245,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Instructor teaching in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-3.webp",
@@ -251,7 +255,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Computer lab in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-4.webp",
@@ -259,7 +265,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Small group learning in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-5.webp",
@@ -267,7 +275,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Training seminar in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-6.webp",
@@ -275,7 +285,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Library study in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-7.webp",
@@ -283,7 +295,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Professional development in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-8.webp",
@@ -291,7 +305,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Collaborative activity in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/gallery-9.webp",
@@ -299,7 +315,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "1200 × 900",
     "concept": "Classroom presentation in an authentic adult education environment, natural light.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "456 × 342",
+    "note": "AI-generated illustrative learning scene cropped from a contact sheet; not actual CDIP event photography. Use higher-resolution individual photos for production lightbox if needed."
   },
   {
     "file": "assets/images/faq-support.webp",

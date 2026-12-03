@@ -38,3 +38,6 @@ Extract `Learen-Footer-Decor-Assets.zip` into the project root. Footer and banne
 
 ## Alternative hero, About and Services artwork
 Extract `Learen-About-Services-Images.zip` into the project root. Six existing photo slots load automatically, without HTML changes. Contact-sheet crops are prototype assets; consider higher-resolution individual generations for large hero or desktop displays. Browser visual review remains pending.
+
+## Gallery artwork
+Extract `Learen-Gallery-Images.zip` into the project root. The nine existing gallery image slots load automatically. Existing lightbox behavior is retained. This completes generation of all 56 assets in the current manifest; repository availability of the final nine assets must be confirmed after upload. Browser visual QA and approved CDIP branding/content remain separate tasks.
