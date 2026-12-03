@@ -16,3 +16,138 @@ document.addEventListener('DOMContentLoaded', () => {
   dialog?.querySelector('.close')?.addEventListener('click',()=>dialog.close());dialog?.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
   const filters=document.querySelector('[data-filters]'), cards=[...document.querySelectorAll('[data-course]')];if(filters&&cards.length){let category='All';const search=filters.querySelector('input');const apply=()=>{const q=search.value.trim().toLowerCase();let count=0;cards.forEach(c=>{const match=(category==='All'||c.dataset.course===category)&&c.textContent.toLowerCase().includes(q);c.hidden=!match;if(match)count++;});const msg=document.querySelector('#empty-results');if(msg)msg.hidden=count!==0;};filters.querySelectorAll('[data-category]').forEach(b=>b.addEventListener('click',()=>{category=b.dataset.category;filters.querySelectorAll('[data-category]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));apply();}));search.addEventListener('input',apply);const initial=new URLSearchParams(location.search).get('category');const match=[...filters.querySelectorAll('[data-category]')].find(b=>b.dataset.category===initial);match?.click();}
 });
+
+/* Phase 2: progressive motion enhancement. */
+function initLearenMotion() {
+  'use strict';
+  const root = document.documentElement;
+  const media = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  if (media?.matches) return;
+  const pending = new Set();
+  const runningCounters = new Map();
+  let observer = null, metrics = null, scrollFrame = 0, stopped = false;
+  let bar = null;
+  const reveal = (el, animate = true) => {
+    pending.delete(el);
+    el.classList.remove('lr-pending');
+    if (animate && !stopped) el.classList.add('lr-reveal');
+    observer?.unobserve(el);
+  };
+  const revealFocus = (event) => {
+    let el = event.target.closest?.('.lr-pending');
+    while (el) {
+      reveal(el, false);
+      el = el.parentElement?.closest('.lr-pending');
+    }
+  };
+  const counter = (el) => {
+    const original = el.textContent.trim();
+    const match = /^(\d+(?:\.\d+)?)([kKmM%]?)(\+?)$/.exec(original);
+    if (!match || stopped) return;
+    const end = Number(match[1]), decimals = (match[1].split('.')[1] || '').length;
+    if (!Number.isFinite(end) || end === 0) return;
+    const started = performance.now();
+    const state = { original, frame: 0 };
+    runningCounters.set(el, state);
+    const tick = (now) => {
+      if (stopped) return;
+      const p = Math.min(1, (now - started) / 1050);
+      const value = end * (1 - Math.pow(1 - p, 3));
+      el.textContent = p === 1 ? original : value.toFixed(decimals) + match[2] + match[3];
+      if (p < 1) state.frame = requestAnimationFrame(tick);
+      else runningCounters.delete(el);
+    };
+    state.frame = requestAnimationFrame(tick);
+  };
+  const scrollUpdate = () => {
+    scrollFrame = 0;
+    if (!bar || stopped) return;
+    const max = root.scrollHeight - root.clientHeight;
+    const fraction = max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0;
+    bar.style.transform = 'scaleX(' + fraction + ')';
+  };
+  const queueScroll = () => {
+    if (!scrollFrame && !stopped) scrollFrame = requestAnimationFrame(scrollUpdate);
+  };
+  const cleanup = () => {
+    stopped = true;
+    observer?.disconnect();
+    metrics?.disconnect();
+    for (const el of pending) el.classList.remove('lr-pending');
+    pending.clear();
+    document.querySelectorAll('.lr-reveal,.lr-progress-run').forEach(el => el.classList.remove('lr-reveal','lr-progress-run'));
+    for (const [el,state] of runningCounters) {
+      cancelAnimationFrame(state.frame);
+      el.textContent = state.original;
+    }
+    runningCounters.clear();
+    if (scrollFrame) cancelAnimationFrame(scrollFrame);
+    window.removeEventListener('scroll',queueScroll);
+    window.removeEventListener('resize',queueScroll);
+    document.removeEventListener('focusin',revealFocus);
+    root.classList.remove('lr-motion');
+    bar?.remove();
+  };
+  try {
+    root.classList.add('lr-motion');
+    if ('IntersectionObserver' in window) {
+      observer = new IntersectionObserver(entries => {
+        for (const entry of entries) if (entry.isIntersecting) reveal(entry.target);
+      }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
+      const targets = new Map();
+      const add = (el, delay=0, x=0, y=null) => {
+        if (!el || el.closest('[hidden],.hero,.page-banner,.site-header,.slide')) return;
+        if (el.getClientRects().length === 0) return;
+        targets.set(el,{ delay,x,y });
+      };
+      document.querySelectorAll('.section-head').forEach(el=>add(el));
+      document.querySelectorAll('.section .grid,.section .catalog').forEach(grid=>{
+        [...grid.children].forEach((el,i)=>add(el,(i%4)*75));
+      });
+      document.querySelectorAll('.section .split').forEach(split=>{
+        [...split.children].forEach((el,i)=>add(el,i*110,i===0?-22:22,12));
+      });
+      document.querySelectorAll('.faq-list > details,.filter-row,.footer-grid > div').forEach((el,i)=>add(el,(i%3)*65));
+      document.querySelectorAll('.section > .wrap > .form-card,.copyright').forEach(el=>add(el));
+      for (const [el,settings] of targets) {
+        // Do not nest reveal effects, or hide above-fold content while waiting for IO.
+        if ([...targets.keys()].some(other=>other!==el && other.contains(el))) continue;
+        el.style.setProperty('--lr-delay',settings.delay+'ms');
+        if (settings.x) el.style.setProperty('--lr-x',settings.x+'px');
+        if (settings.y!==null) el.style.setProperty('--lr-y',settings.y+'px');
+        if (el.getBoundingClientRect().top >= window.innerHeight - 24) {
+          observer.observe(el);
+          pending.add(el);
+          el.classList.add('lr-pending');
+        } else if (el.getBoundingClientRect().bottom>0) reveal(el);
+      }
+      document.addEventListener('focusin',revealFocus);
+      metrics = new IntersectionObserver(entries=>{
+        for (const entry of entries) {
+          if (!entry.isIntersecting) continue;
+          metrics.unobserve(entry.target);
+          if (stopped) continue;
+          if (entry.target.matches('.track > span')) entry.target.classList.add('lr-progress-run');
+          else counter(entry.target);
+        }
+      },{ threshold:0.25 });
+      document.querySelectorAll('.stat strong,.track > span').forEach(el=>metrics.observe(el));
+    }
+    if (document.querySelector('.site-header') && document.querySelector('.site-footer')) {
+      bar = document.createElement('div');
+      bar.className = 'lr-scroll-progress';
+      bar.setAttribute('aria-hidden','true');
+      document.body.append(bar);
+      window.addEventListener('scroll',queueScroll,{passive:true});
+      window.addEventListener('resize',queueScroll,{passive:true});
+      queueScroll();
+    }
+    const handlePreference = (event) => { if (event.matches) cleanup(); };
+    if (media?.addEventListener) media.addEventListener('change',handlePreference,{once:true});
+    else if (media?.addListener) media.addListener(handlePreference);
+  } catch (error) {
+    cleanup();
+    console.warn('Learen motion disabled:',error);
+  }
+}
+document.addEventListener('DOMContentLoaded', initLearenMotion, { once:true });

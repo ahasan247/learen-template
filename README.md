@@ -12,3 +12,8 @@ Standalone HTML5/CSS/JavaScript. Open index.html directly or run `python -m http
 
 ## Next phase
 Approve layout; generate and place images; then apply approved CDIP branding and integrate into Laravel. Replace demo content with verified organizational information. Verify browser rendering at desktop/tablet/mobile before release.
+
+## Motion system (Phase 2)
+Native CSS keyframes, IntersectionObserver and requestAnimationFrame power hero entrances, one-time scroll reveals, staggered cards, number counters, progress bar fills, testimonial transitions, navigation/dialog entrances, hover/focus/press feedback and a reading progress line. No third-party JS animation dependency. Content stays available without animation support; reduced-motion users receive the static presentation. Animations are shared across pages and component previews.
+
+Manual browser QA: check homepage at 1440, 768 and 390px; scroll through all sections; check filtered courses, FAQ, gallery dialog, mobile nav, keyboard focus and reduced-motion preference. Motion behavior has not yet been visually verified in a browser.
