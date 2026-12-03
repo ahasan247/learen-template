@@ -1,0 +1,282 @@
+[
+  {
+    "file": "assets/images/hero-trainer.webp",
+    "description": "Hero · confident professional educator",
+    "aspect_ratio": "6:5",
+    "recommended_dimensions": "1440 × 1200",
+    "concept": "Confident educator in warm yellow or neutral clothing, books or tablet, dark chalkboard backdrop, subject centered for geometric crop.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/welcome-learner.webp",
+    "description": "Welcome · learner using laptop",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Smiling adult learner using a laptop in a bright training or library setting, centered, warm natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/course-python.webp",
+    "description": "Course · Technology",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Technology learners collaborating at a laptop.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/portrait-linda-bacote.webp",
+    "description": "Linda Bacote · portrait",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "512 × 512",
+    "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/course-business.webp",
+    "description": "Course · Business",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Professional working at a laptop with marketing analytics.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/portrait-jane-cooper.webp",
+    "description": "Jane Cooper · portrait",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "512 × 512",
+    "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/course-lifestyle.webp",
+    "description": "Course · Life Style",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Two adult learners discussing a tablet and online content.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/portrait-martin-scorsese.webp",
+    "description": "Martin Scorsese · portrait",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "512 × 512",
+    "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/course-language.webp",
+    "description": "Course · Language",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Educator at a whiteboard during an adult language class.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/portrait-jessica-hische.webp",
+    "description": "Jessica Hische · portrait",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "512 × 512",
+    "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/course-design.webp",
+    "description": "Course · Art & Design",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Creative professional using design tools at a desk.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/portrait-devon-lane.webp",
+    "description": "Devon Lane · portrait",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "512 × 512",
+    "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/course-science.webp",
+    "description": "Course · Science",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Adult science trainer demonstrating a simple safe laboratory activity.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/portrait-degrass-tyson.webp",
+    "description": "deGrass Tyson · portrait",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "512 × 512",
+    "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/testimonial-learners.webp",
+    "description": "Testimonials · collaborative learners",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Two adult learners smiling together while holding a tablet, authentic classroom setting, centered subjects.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/news-coding.webp",
+    "description": "News · Javascript",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Students collaborating on a coding exercise at a computer.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/news-workshop.webp",
+    "description": "News · Development",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Two adult professionals working through course materials at a training workshop.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/news-data-science.webp",
+    "description": "News · Data Science",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "960 × 720",
+    "concept": "Adult instructor explaining data analysis to a colleague in a modern classroom.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/learning-progress.webp",
+    "description": "Learning progress · tablet learners",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Two adult learners focused on a tablet, natural warm light, dark neutral classroom backdrop.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/hero-alternate.webp",
+    "description": "Alternate hero · collaborative learning",
+    "aspect_ratio": "6:5",
+    "recommended_dimensions": "1440 × 1200",
+    "concept": "Small group of adult learners in a modern classroom; subject centered for collage mask.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/why-learning.webp",
+    "description": "Why learn · training group",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Group of adult learners participating in a professional training workshop.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/about-teacher.webp",
+    "description": "We Will Help You To Learn Easily With The Guidance Of A Professional Teacher",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Professional trainer mentoring adult learners in a modern training room.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/services-learning.webp",
+    "description": "Every Child Deserves The Chance To Learn",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Welcoming educational environment with learners and a teacher.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/services-beginner.webp",
+    "description": "The expert in anything was once a beginner",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Adult beginner practicing a new skill with an instructor.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/services-pleasure.webp",
+    "description": "What we learn with pleasure we never forget",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Engaged adult training participants collaborating at a table.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-1.webp",
+    "description": "Workshop discussion",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Workshop discussion in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-2.webp",
+    "description": "Instructor teaching",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Instructor teaching in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-3.webp",
+    "description": "Computer lab",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Computer lab in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-4.webp",
+    "description": "Small group learning",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Small group learning in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-5.webp",
+    "description": "Training seminar",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Training seminar in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-6.webp",
+    "description": "Library study",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Library study in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-7.webp",
+    "description": "Professional development",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Professional development in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-8.webp",
+    "description": "Collaborative activity",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Collaborative activity in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/gallery-9.webp",
+    "description": "Classroom presentation",
+    "aspect_ratio": "4:3",
+    "recommended_dimensions": "1200 × 900",
+    "concept": "Classroom presentation in an authentic adult education environment, natural light.",
+    "status": "pending generation"
+  },
+  {
+    "file": "assets/images/faq-support.webp",
+    "description": "If have Questions you can clarify here",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "1200 × 1200",
+    "concept": "Friendly professional learning support advisor at a desk.",
+    "status": "pending generation"
+  }
+]
