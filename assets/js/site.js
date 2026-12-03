@@ -265,3 +265,52 @@ function initLearenDecorations() {
   });
 }
 document.addEventListener('DOMContentLoaded', initLearenDecorations, { once: true });
+
+
+/* Batch 07 — responsive edge artwork, with the existing footer SVG as fallback. */
+function initLearenFooterArt() {
+  const source = document.querySelector('script[src$="assets/js/site.js"]');
+  if (!source) return;
+  const directory = new URL('../images/', source.src);
+  const groups = [
+    {selector:'.site-footer', assets:[
+      ['footer-book-stack.webp','lr-footer-stack',480],
+      ['footer-graduate.webp','lr-footer-graduate',480],
+      ['footer-academic.webp','lr-footer-academic',480]
+    ]},
+    {selector:'.page-banner',assets:[
+      ['doodle-flight-path.webp','lr-banner-flight',320],
+      ['doodle-sparkles.webp','lr-banner-sparkles',320]
+    ]}
+  ];
+  const load = (section, assets) => {
+    assets.forEach(([filename, className, size]) => {
+      if (section.querySelector('.'+className)) return;
+      const img = new Image();
+      img.className = 'lr-edge-art ' + className;
+      img.alt = '';
+      img.setAttribute('aria-hidden','true');
+      img.width = size;
+      img.height = size;
+      img.decoding = 'async';
+      img.onload = () => {
+        if (!section.isConnected || section.querySelector('.'+className)) return;
+        section.append(img);
+        if (className === 'lr-footer-stack') section.classList.add('lr-footer-art-ready');
+      };
+      img.src = new URL(filename,directory).href;
+    });
+  };
+  groups.forEach(({selector,assets}) => {
+    const sections = document.querySelectorAll(selector);
+    const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        load(entry.target,assets);
+      });
+    },{rootMargin:'300px 0px'}) : null;
+    sections.forEach(section => observer ? observer.observe(section) : load(section,assets));
+  });
+}
+document.addEventListener('DOMContentLoaded',initLearenFooterArt,{once:true});

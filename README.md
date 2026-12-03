@@ -32,3 +32,6 @@ Extract `Learen-News-Images.zip` into the project root. The three existing news 
 
 ## Support and decoration artwork
 Extract `Learen-Support-Decor-Assets.zip` into the project root. FAQ and Contact share the support illustration, and four section backgrounds automatically load the decorative assets when present. Mobile layouts suppress background artwork. Existing fallbacks remain.
+
+## Footer and banner artwork
+Extract `Learen-Footer-Decor-Assets.zip` into the project root. Footer and banner artwork loads automatically when present, with desktop-only placement outside text content. The prior footer SVG fallback remains. Browser visual review is pending.

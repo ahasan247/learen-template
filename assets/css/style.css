@@ -178,3 +178,28 @@
   .doodles.lr-decor-before::before,.doodles.lr-decor-after::after { display:none; }
   .contact-support-photo { width:min(100%,280px); }
 }
+
+
+/* Batch 07 — use only the outer gutters, never the footer text columns. */
+.lr-edge-art { display:none; position:absolute; pointer-events:none; object-fit:contain; z-index:0; }
+.page-banner { position:relative; overflow:hidden; isolation:isolate; }
+.page-banner > .wrap { position:relative; z-index:1; }
+@media(min-width:1400px) {
+  .site-footer.lr-footer-art-ready > .footer-art { display:none; }
+  .site-footer .lr-edge-art {
+    display:block;
+    width:min(145px,calc((100vw - var(--container))/2 - 12px));
+    height:auto;
+  }
+  .lr-footer-stack { bottom:0; left:5px; }
+  .lr-footer-graduate { left:5px; bottom:min(115px,calc((100vw - var(--container))/2 - 20px)); }
+  .lr-footer-academic { bottom:5px; right:5px; }
+}
+@media(min-width:1200px) {
+  .page-banner .lr-edge-art { display:block; width:min(105px,8vw); height:auto; opacity:.24; }
+  .lr-banner-flight { left:3%; bottom:12%; }
+  .lr-banner-sparkles { right:3%; top:12%; }
+}
+@media(min-width:1400px) and (prefers-reduced-motion:no-preference) {
+  .lr-motion .lr-footer-graduate { animation:lr-doodle-drift 2400ms ease-in-out 2 alternate; }
+}

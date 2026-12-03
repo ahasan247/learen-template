@@ -295,7 +295,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Friendly professional learning support advisor at a desk.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "410 × 410",
     "placement": "FAQ and Contact page",
     "note": "AI-generated illustrative advisor, not an actual employee."
@@ -379,7 +379,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -389,7 +389,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -399,7 +399,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -409,7 +409,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -419,7 +419,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -429,7 +429,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -439,7 +439,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
   },
   {
@@ -449,7 +449,57 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "Transparent green and coral line art",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/footer-graduate.webp",
+    "description": "Graduate character",
+    "placement": "Footer left, above book stack",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "480 × 480",
+    "actual_dimensions": "480 × 480",
+    "concept": "AI-generated transparent educational illustration in Learen palette",
+    "status": "generated; local asset upload pending"
+  },
+  {
+    "file": "assets/images/footer-book-stack.webp",
+    "description": "Colorful book stack",
+    "placement": "Footer left, replaces existing SVG after successful load",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "480 × 480",
+    "actual_dimensions": "480 × 480",
+    "concept": "AI-generated transparent educational illustration in Learen palette",
+    "status": "generated; local asset upload pending"
+  },
+  {
+    "file": "assets/images/footer-academic.webp",
+    "description": "Academic book and cap illustration",
+    "placement": "Footer right",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "480 × 480",
+    "actual_dimensions": "480 × 480",
+    "concept": "AI-generated transparent educational illustration in Learen palette",
+    "status": "generated; local asset upload pending"
+  },
+  {
+    "file": "assets/images/doodle-flight-path.webp",
+    "description": "Paper plane and dashed flight trail",
+    "placement": "Page banner left",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "AI-generated transparent educational illustration in Learen palette",
+    "status": "generated; local asset upload pending"
+  },
+  {
+    "file": "assets/images/doodle-sparkles.webp",
+    "description": "Educational sparkle accent",
+    "placement": "Page banner right",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "AI-generated transparent educational illustration in Learen palette",
+    "status": "generated; local asset upload pending"
   }
 ]

@@ -87,3 +87,13 @@ Extract `Learen-Support-Decor-Assets.zip` into the project root. The 410 × 410 
 - `assets/images/doodle-book-stack.webp`
 - `assets/images/doodle-dots.webp`
 - `assets/images/doodle-waves.webp`
+
+## Batch 07 — Footer and remaining decorative artwork
+
+Extract `Learen-Footer-Decor-Assets.zip` into the project root. Three transparent 480 × 480 WebP footer illustrations appear only at 1400px and above, constrained to the outer gutters. Two 320 × 320 banner accents appear at 1200px and above. The existing footer SVG remains if the replacement stack fails to load. All artwork is decorative and excluded from the accessibility tree.
+
+- `assets/images/footer-graduate.webp` — Footer left, above book stack
+- `assets/images/footer-book-stack.webp` — Footer left, replaces existing SVG after successful load
+- `assets/images/footer-academic.webp` — Footer right
+- `assets/images/doodle-flight-path.webp` — Page banner left
+- `assets/images/doodle-sparkles.webp` — Page banner right
