@@ -73,3 +73,17 @@ Three optimized 4:3 WebP images (696 × 522) prepared for existing news cards. E
 - `assets/images/news-coding.webp`
 - `assets/images/news-workshop.webp`
 - `assets/images/news-data-science.webp`
+
+## Batch 06 — Learning support and section decorations
+
+Extract `Learen-Support-Decor-Assets.zip` into the project root. The 410 × 410 support photo is reused in FAQ and Contact. Eight transparent 320 × 320 WebP illustrations load in matching hero, featured categories, testimonial and booking sections. Original dotted artwork remains if assets are unavailable; decorative images are hidden on small screens. The homepage booking layout is unchanged. The support image depicts a fictional advisor, not a CDIP employee.
+
+- `assets/images/faq-support.webp`
+- `assets/images/doodle-book.webp`
+- `assets/images/doodle-pencil.webp`
+- `assets/images/doodle-graduation-cap.webp`
+- `assets/images/doodle-paper-plane.webp`
+- `assets/images/doodle-lightbulb.webp`
+- `assets/images/doodle-book-stack.webp`
+- `assets/images/doodle-dots.webp`
+- `assets/images/doodle-waves.webp`

@@ -29,3 +29,6 @@ Extract `Learen-Profile-Portraits.zip` into the project root. Existing course av
 
 ## Blog and latest news artwork
 Extract `Learen-News-Images.zip` into the project root. The three existing news card image slots load the matching WebP files automatically; no HTML edits are needed. AI-generated scenes are illustrative rather than actual event photography.
+
+## Support and decoration artwork
+Extract `Learen-Support-Decor-Assets.zip` into the project root. FAQ and Contact share the support illustration, and four section backgrounds automatically load the decorative assets when present. Mobile layouts suppress background artwork. Existing fallbacks remain.

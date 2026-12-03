@@ -147,3 +147,34 @@
   .lr-motion .category:hover .category-art { transform:translateY(-4px) scale(1.08); }
 }
 @media(prefers-reduced-motion:reduce){.category .category-art{transition:none}}
+
+
+/* Batch 06: quiet, non-interactive educational background artwork.
+   Existing dotted backgrounds remain when files are missing. */
+.doodles.lr-decor-before::before,
+.doodles.lr-decor-after::after {
+  width:clamp(70px,8vw,140px);
+  height:clamp(70px,8vw,140px);
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:contain;
+  border-radius:0;
+  opacity:.17;
+  pointer-events:none;
+}
+.doodles.lr-decor-before::before { background-image:var(--lr-decor-before); }
+.doodles.lr-decor-after::after { background-image:var(--lr-decor-after); }
+.hero.doodles.lr-decor-before::before { left:5%; top:11%; }
+.hero.doodles.lr-decor-after::after { right:2%; bottom:5%; }
+.booking.doodles.lr-decor-before::before { left:2%; top:15%; }
+.booking.doodles.lr-decor-after::after { right:1.5%; bottom:18%; }
+.contact-support-photo { width:min(100%,330px); margin:24px 0 0; }
+.contact-support-photo .image-slot { aspect-ratio:1; border-radius:20px; }
+.contact-support-photo .image-slot img { object-position:center; }
+@media(max-width:960px) {
+  .doodles.lr-decor-before::before,.doodles.lr-decor-after::after { opacity:.10; width:76px; height:76px; }
+}
+@media(max-width:680px) {
+  .doodles.lr-decor-before::before,.doodles.lr-decor-after::after { display:none; }
+  .contact-support-photo { width:min(100%,280px); }
+}

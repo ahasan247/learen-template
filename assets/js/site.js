@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', initLearenMotion, { once:true });
 
 /* Generated image batches: only request declared assets; retain the local fallback on failure. */
 function initLearenImages() {
-  const prepared = new Set(["hero-trainer.webp","welcome-learner.webp","testimonial-learners.webp","learning-progress.webp","course-python.webp","course-business.webp","course-lifestyle.webp","course-language.webp","course-design.webp","course-science.webp","portrait-linda-bacote.webp","portrait-jane-cooper.webp","portrait-martin-scorsese.webp","portrait-jessica-hische.webp","portrait-devon-lane.webp","portrait-degrass-tyson.webp","news-coding.webp","news-workshop.webp","news-data-science.webp"]);
+  const prepared = new Set(["hero-trainer.webp","welcome-learner.webp","testimonial-learners.webp","learning-progress.webp","course-python.webp","course-business.webp","course-lifestyle.webp","course-language.webp","course-design.webp","course-science.webp","portrait-linda-bacote.webp","portrait-jane-cooper.webp","portrait-martin-scorsese.webp","portrait-jessica-hische.webp","portrait-devon-lane.webp","portrait-degrass-tyson.webp","news-coding.webp","news-workshop.webp","news-data-science.webp","faq-support.webp"]);
   const pending = new Map();
   const load = (img) => {
     const path = img.dataset.image;
@@ -228,3 +228,40 @@ function initLearenCategoryIcons() {
   cards.forEach(card => observer ? observer.observe(card) : load(card));
 }
 document.addEventListener('DOMContentLoaded', initLearenCategoryIcons, {once:true});
+
+
+/* Batch 06: decorative artwork, loaded only for matching sections. */
+function initLearenDecorations() {
+  const source = document.querySelector('script[src$="assets/js/site.js"]');
+  if (!source) return;
+  const imageDirectory = new URL('../images/', source.src);
+  const groups = [
+    ['.hero.doodles', 'waves', 'dots'],
+    ['#categories.doodles', 'book', 'graduation-cap'],
+    ['#testimonials.doodles', 'paper-plane', 'pencil'],
+    ['.booking.doodles', 'lightbulb', 'book-stack']
+  ];
+  const cache = new Map();
+  const prepare = (name) => {
+    if (!cache.has(name)) cache.set(name, new Promise(resolve => {
+      const image = new Image();
+      const url = new URL('doodle-' + name + '.webp', imageDirectory).href;
+      image.onload = () => resolve(url);
+      image.onerror = () => resolve(null);
+      image.src = url;
+    }));
+    return cache.get(name);
+  };
+  groups.forEach(([selector, first, second]) => {
+    document.querySelectorAll(selector).forEach(section => {
+      [[first,'before'],[second,'after']].forEach(([name,side]) => {
+        prepare(name).then(url => {
+          if (!url || !section.isConnected) return;
+          section.style.setProperty('--lr-decor-' + side, 'url("' + url + '")');
+          section.classList.add('lr-decor-' + side);
+        });
+      });
+    });
+  });
+}
+document.addEventListener('DOMContentLoaded', initLearenDecorations, { once: true });

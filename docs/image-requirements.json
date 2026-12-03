@@ -137,7 +137,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Students collaborating on a coding exercise at a computer.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "696 × 522",
     "note": "AI-generated illustrative training scene; not documentation of an actual CDIP event."
   },
@@ -147,7 +147,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Two adult professionals working through course materials at a training workshop.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "696 × 522",
     "note": "AI-generated illustrative training scene; not documentation of an actual CDIP event."
   },
@@ -157,7 +157,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Adult instructor explaining data analysis to a colleague in a modern classroom.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "696 × 522",
     "note": "AI-generated illustrative training scene; not documentation of an actual CDIP event."
   },
@@ -295,7 +295,10 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Friendly professional learning support advisor at a desk.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "410 × 410",
+    "placement": "FAQ and Contact page",
+    "note": "AI-generated illustrative advisor, not an actual employee."
   },
   {
     "file": "assets/images/category-science.webp",
@@ -368,5 +371,85 @@
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
     "status": "available in repository",
     "placement": "Reserved for future category cards"
+  },
+  {
+    "file": "assets/images/doodle-book.webp",
+    "description": "Educational decorative illustration — book",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-pencil.webp",
+    "description": "Educational decorative illustration — pencil",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-graduation-cap.webp",
+    "description": "Educational decorative illustration — graduation-cap",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-paper-plane.webp",
+    "description": "Educational decorative illustration — paper-plane",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-lightbulb.webp",
+    "description": "Educational decorative illustration — lightbulb",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-book-stack.webp",
+    "description": "Educational decorative illustration — book-stack",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-dots.webp",
+    "description": "Educational decorative illustration — dots",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
+  },
+  {
+    "file": "assets/images/doodle-waves.webp",
+    "description": "Educational decorative illustration — waves",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "320 × 320",
+    "actual_dimensions": "320 × 320",
+    "concept": "Transparent green and coral line art",
+    "status": "generated; local asset upload pending",
+    "placement": "Hero, featured categories, testimonials or booking background"
   }
 ]
