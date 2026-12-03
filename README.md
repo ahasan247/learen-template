@@ -41,3 +41,7 @@ Extract `Learen-About-Services-Images.zip` into the project root. Six existing p
 
 ## Gallery artwork
 Extract `Learen-Gallery-Images.zip` into the project root. The nine existing gallery image slots load automatically. Existing lightbox behavior is retained. This completes generation of all 56 assets in the current manifest; repository availability of the final nine assets must be confirmed after upload. Browser visual QA and approved CDIP branding/content remain separate tasks.
+
+## Motion V2 — expanded scroll entrances
+
+The original purchased Elementor Home and Home 2 settings use fade-in-up/down/left/right, zoom, rotation, roll-in and staggered delays. The standalone frontend now adapts those effects into widget-level headings, CTAs, photo entrances, grid/card cascades, statistics, form fields and footer reveals. Rotation is deliberately restrained to 6 degrees, not a full roll. Desktop browsers supporting CSS view timelines also receive subtle scroll-linked photo movement and decorative reveals. Mobile motion is lighter; reduced-motion and print disable animations. Native scrolling is unchanged. No new dependencies or HTML layout changes. Existing 56 generated assets and interactions are retained. JavaScript parsing and targeted checks are performed; browser visual testing and precise original-demo matching remain separate QA tasks.

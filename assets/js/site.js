@@ -25,7 +25,7 @@ function initLearenMotion() {
   if (media?.matches) return;
   const pending = new Set();
   const runningCounters = new Map();
-  let observer = null, metrics = null, scrollFrame = 0, stopped = false;
+  let observer = null, metrics = null, filterObserver = null, scrollFrame = 0, stopped = false;
   let bar = null;
   const reveal = (el, animate = true) => {
     pending.delete(el);
@@ -73,6 +73,7 @@ function initLearenMotion() {
     stopped = true;
     observer?.disconnect();
     metrics?.disconnect();
+    filterObserver?.disconnect();
     for (const el of pending) el.classList.remove('lr-pending');
     pending.clear();
     document.querySelectorAll('.lr-reveal,.lr-progress-run').forEach(el => el.classList.remove('lr-reveal','lr-progress-run'));
@@ -93,35 +94,77 @@ function initLearenMotion() {
     if ('IntersectionObserver' in window) {
       observer = new IntersectionObserver(entries => {
         for (const entry of entries) if (entry.isIntersecting) reveal(entry.target);
-      }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
+      }, { threshold: 0, rootMargin: '0px 0px -8px 0px' });
       const targets = new Map();
-      const add = (el, delay=0, x=0, y=null) => {
+      const add = (el, delay=0, effect='up') => {
         if (!el || el.closest('[hidden],.hero,.page-banner,.site-header,.slide')) return;
-        if (el.getClientRects().length === 0) return;
-        targets.set(el,{ delay,x,y });
+        if (el.getClientRects().length === 0 || targets.has(el)) return;
+        targets.set(el,{delay:Math.min(delay,500),effect});
       };
-      document.querySelectorAll('.section-head').forEach(el=>add(el));
-      document.querySelectorAll('.section .grid,.section .catalog').forEach(grid=>{
-        [...grid.children].forEach((el,i)=>add(el,(i%4)*75));
+      // Reveal headings and CTA separately, as in the source Elementor kit.
+      document.querySelectorAll('.section-head').forEach(head=>{
+        [...head.children].forEach((el,i)=>add(el,i*120,'down'));
       });
+      // Reveal the photo as one unit; stagger the adjacent copy at widget level.
       document.querySelectorAll('.section .split').forEach(split=>{
-        [...split.children].forEach((el,i)=>add(el,i*110,i===0?-22:22,12));
+        [...split.children].forEach((column,i)=>{
+          if (column.matches('.organic,.media-play,.image-slot')) {
+            add(column,100,i===0?'rotate-left':'rotate-right');
+            return;
+          }
+          if (column.matches('.form-card')) {
+            add(column,140,'zoom');
+            return;
+          }
+          const children=[...column.children];
+          if (!children.length) { add(column,i*100,'up'); return; }
+          children.forEach((el,j)=>{
+            if (el.matches('.stat-grid,.grid,.faq-list,.catalog')) return;
+            const effect=el.matches('h1,h2')?'down':el.matches('.phone')?'right':el.matches('.contact-support-photo')?'zoom':'up';
+            add(el,j*90,effect);
+          });
+        });
       });
-      document.querySelectorAll('.faq-list > details,.filter-row,.footer-grid > div').forEach((el,i)=>add(el,(i%3)*65));
-      document.querySelectorAll('.section > .wrap > .form-card,.copyright').forEach(el=>add(el));
+      document.querySelectorAll('.section .grid,.section .catalog,.stat-grid').forEach(grid=>{
+        [...grid.children].forEach((el,i)=>{
+          const effect=el.matches('.category,.team-card,[data-gallery],.stat')?'zoom':'up';
+          add(el,(i%6)*85,effect);
+        });
+      });
+      document.querySelectorAll('.faq-list > details,.filter-row,.footer-grid > div').forEach((el,i)=>add(el,(i%5)*85));
+      document.querySelectorAll('.section > .wrap > .form-card').forEach(el=>add(el,100,'zoom'));
+      document.querySelectorAll('.under-grid,.copyright').forEach(el=>add(el,100));
+      // No nested pending nodes: card contents are animated by CSS after their parent enters.
       for (const [el,settings] of targets) {
-        // Do not nest reveal effects, or hide above-fold content while waiting for IO.
         if ([...targets.keys()].some(other=>other!==el && other.contains(el))) continue;
+        el.dataset.lrEffect=settings.effect;
         el.style.setProperty('--lr-delay',settings.delay+'ms');
-        if (settings.x) el.style.setProperty('--lr-x',settings.x+'px');
-        if (settings.y!==null) el.style.setProperty('--lr-y',settings.y+'px');
-        if (el.getBoundingClientRect().top >= window.innerHeight - 24) {
+        const rect=el.getBoundingClientRect();
+        if (rect.top >= window.innerHeight - 12) {
           observer.observe(el);
           pending.add(el);
           el.classList.add('lr-pending');
-        } else if (el.getBoundingClientRect().bottom>0) reveal(el);
+        } else if (rect.bottom>0) reveal(el);
       }
       document.addEventListener('focusin',revealFocus);
+      // Filtering may expose cards that were hidden when motion was initialized.
+      // Re-register only newly visible cards; never hide a result already on screen.
+      if ('MutationObserver' in window && document.querySelector('[data-filters]')) {
+        filterObserver = new MutationObserver(records=>{
+          for (const {target:el} of records) {
+            if (!el.matches('[data-course]') || el.hidden) continue;
+            if (pending.has(el)) { reveal(el,false); continue; }
+            if (!el.dataset.lrEffect) {
+              el.dataset.lrEffect='up';
+              el.style.setProperty('--lr-delay','0ms');
+              if (el.getBoundingClientRect().top < window.innerHeight) reveal(el);
+              else { observer.observe(el); pending.add(el); el.classList.add('lr-pending'); }
+            }
+          }
+        });
+        document.querySelectorAll('[data-course]').forEach(el=>filterObserver.observe(el,{attributes:true,attributeFilter:['hidden']}));
+      }
+
       metrics = new IntersectionObserver(entries=>{
         for (const entry of entries) {
           if (!entry.isIntersecting) continue;
@@ -143,7 +186,7 @@ function initLearenMotion() {
       queueScroll();
     }
     const handlePreference = (event) => { if (event.matches) cleanup(); };
-    if (media?.addEventListener) media.addEventListener('change',handlePreference,{once:true});
+    if (media?.addEventListener) media.addEventListener('change',handlePreference);
     else if (media?.addListener) media.addListener(handlePreference);
   } catch (error) {
     cleanup();

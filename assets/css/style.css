@@ -203,3 +203,120 @@
 @media(min-width:1400px) and (prefers-reduced-motion:no-preference) {
   .lr-motion .lr-footer-graduate { animation:lr-doodle-drift 2400ms ease-in-out 2 alternate; }
 }
+
+
+/* Motion V2 — widget-level entrances inspired by the purchased Learen kit.
+   The existing component interactions and image loaders are preserved. */
+:root {
+  --motion-reveal: 880ms;
+  --motion-distance: 36px;
+  --motion-cascade: 110ms;
+}
+@keyframes lr-widget-enter {
+  from {
+    opacity:0;
+    translate:var(--lr-enter-x,0px) var(--lr-enter-y,30px);
+    scale:var(--lr-enter-scale,1);
+    rotate:var(--lr-enter-angle,0deg);
+  }
+  to { opacity:1; translate:0 0; scale:1; rotate:0deg; }
+}
+@keyframes lr-inner-enter {
+  from { opacity:0; translate:0 16px; }
+  to { opacity:1; translate:0 0; }
+}
+@keyframes lr-image-iris {
+  from { scale:1.09; }
+  to { scale:1; }
+}
+@keyframes lr-art-in {
+  from { opacity:0; translate:0 18px; rotate:-12deg; scale:.83; }
+  to { opacity:var(--lr-art-opacity,.17); translate:0 0; rotate:0deg; scale:1; }
+}
+@keyframes lr-scroll-photo {
+  from { translate:0 -2%; scale:1.075; }
+  to { translate:0 2%; scale:1.075; }
+}
+.lr-motion [data-lr-effect] {
+  --lr-enter-x:0px; --lr-enter-y:32px;
+  --lr-enter-scale:1; --lr-enter-angle:0deg;
+}
+.lr-motion [data-lr-effect="down"] { --lr-enter-y:-24px; }
+.lr-motion [data-lr-effect="zoom"] { --lr-enter-y:20px; --lr-enter-scale:.92; }
+.lr-motion [data-lr-effect="right"] { --lr-enter-x:24px; --lr-enter-y:0px; }
+.lr-motion [data-lr-effect="rotate-left"] { --lr-enter-x:-24px; --lr-enter-y:14px; --lr-enter-scale:.95; --lr-enter-angle:-6deg; }
+.lr-motion [data-lr-effect="rotate-right"] { --lr-enter-x:24px; --lr-enter-y:14px; --lr-enter-scale:.95; --lr-enter-angle:6deg; }
+.lr-motion [data-lr-effect].lr-reveal {
+  animation:lr-widget-enter var(--motion-reveal) var(--motion-ease) var(--lr-delay,0ms) backwards;
+}
+.lr-motion [data-lr-effect].lr-reveal:focus-within { animation:none; }
+.lr-motion .hero-copy > h1 { --lr-y:-30px; animation-duration:950ms; }
+.lr-motion .hero-copy > p { animation-delay:180ms; }
+.lr-motion .hero-copy > .actions { animation-delay:320ms; }
+.lr-motion .hero-art { animation-duration:1150ms; --lr-scale:.92; }
+.lr-motion .hero-art .image-slot img { animation:lr-image-iris 1250ms var(--motion-ease) 220ms backwards; }
+
+/* Inner cascades run only after the parent card enters. No extra observer or hidden state. */
+.lr-motion .lr-reveal:is(.service-card,.category) > .icon,
+.lr-motion .lr-reveal:is(.course-card,.news-card,.team-card) .card-body > :is(.person,h3,.meta),
+.lr-motion .lr-reveal:is(.service-card,.category) > :is(h3,p,.text-link,.arrow),
+.lr-motion .lr-reveal.form-card > h2,
+.lr-motion .lr-reveal.form-card .field,
+.lr-motion .lr-reveal.form-card form > .btn,
+.lr-motion .lr-reveal.stat > :is(small,strong,b) {
+  animation:lr-inner-enter 620ms var(--motion-ease) calc(var(--lr-delay,0ms) + var(--lr-inner-delay,120ms)) backwards;
+}
+.lr-motion .lr-reveal:is(.service-card,.category) > h3,
+.lr-motion .lr-reveal:is(.course-card,.news-card,.team-card) .card-body > h3,
+.lr-motion .lr-reveal.stat > strong { --lr-inner-delay:220ms; }
+.lr-motion .lr-reveal:is(.service-card,.category) > :is(p,.text-link,.arrow),
+.lr-motion .lr-reveal:is(.course-card,.news-card,.team-card) .card-body > .meta,
+.lr-motion .lr-reveal.stat > b { --lr-inner-delay:310ms; }
+.lr-motion .lr-reveal.form-card .field:nth-child(1) { --lr-inner-delay:160ms; }
+.lr-motion .lr-reveal.form-card .field:nth-child(2) { --lr-inner-delay:220ms; }
+.lr-motion .lr-reveal.form-card .field:nth-child(3) { --lr-inner-delay:280ms; }
+.lr-motion .lr-reveal.form-card .field:nth-child(4) { --lr-inner-delay:340ms; }
+.lr-motion .lr-reveal.form-card .field:nth-child(5) { --lr-inner-delay:400ms; }
+.lr-motion .lr-reveal.form-card form > .btn { --lr-inner-delay:460ms; }
+.lr-motion .lr-reveal:focus-within * { animation-delay:0ms; }
+.lr-motion .lr-reveal:focus-within :focus { animation:none!important; opacity:1!important; }
+.lr-motion .lr-reveal.organic .image-slot img {
+  animation:lr-image-iris 1100ms var(--motion-ease) var(--lr-delay,0ms) backwards;
+}
+/* Native scroll-driven motion is progressive enhancement. Unsupported browsers keep entrances. */
+@supports (animation-timeline:view()) {
+  @media(min-width:961px) and (prefers-reduced-motion:no-preference) {
+    .lr-motion .organic .image-slot > img[data-ready="true"] {
+      animation:lr-scroll-photo linear both;
+      animation-timeline:view();
+      animation-range:entry 0% exit 100%;
+    }
+    .lr-motion .doodles.lr-decor-before::before,
+    .lr-motion .doodles.lr-decor-after::after {
+      animation:lr-art-in linear both;
+      animation-timeline:view();
+      animation-range:entry 0% entry 45%;
+    }
+    .lr-motion .doodles.lr-decor-before::before { --lr-art-opacity:.17; }
+    .lr-motion .doodles.lr-decor-after::after { --lr-art-opacity:.17; }
+  }
+}
+@media(max-width:680px) {
+  :root { --motion-reveal:640ms; --motion-distance:18px; }
+  .lr-motion [data-lr-effect] { --lr-enter-x:0px!important; --lr-enter-y:16px; --lr-enter-angle:0deg!important; }
+  .lr-motion [data-lr-effect].lr-reveal { animation-delay:min(var(--lr-delay,0ms),180ms); }
+  .lr-motion .lr-reveal :is(.icon,.person,h3,p,.meta,.text-link,.field,.arrow,small,strong,b) {
+    --lr-inner-delay:100ms;
+  }
+  .lr-motion .lr-reveal.form-card .field { --lr-inner-delay:120ms; }
+}
+@media(prefers-reduced-motion:reduce),print {
+  .lr-motion [data-lr-effect].lr-reveal,
+  .lr-motion .lr-reveal *,
+  .lr-motion .organic .image-slot > img,
+  .lr-motion .doodles::before,.lr-motion .doodles::after {
+    animation:none!important; opacity:1; translate:none; scale:none; rotate:none;
+  }
+  .lr-motion .doodles::before,.lr-motion .doodles::after { opacity:.17; }
+  .lr-pending { opacity:1!important; }
+}
