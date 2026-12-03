@@ -29,7 +29,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "512 × 512",
+    "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
   {
     "file": "assets/images/course-business.webp",
@@ -45,7 +47,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "512 × 512",
+    "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
   {
     "file": "assets/images/course-lifestyle.webp",
@@ -61,7 +65,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "512 × 512",
+    "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
   {
     "file": "assets/images/course-language.webp",
@@ -77,7 +83,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "512 × 512",
+    "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
   {
     "file": "assets/images/course-design.webp",
@@ -93,7 +101,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "512 × 512",
+    "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
   {
     "file": "assets/images/course-science.webp",
@@ -109,7 +119,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "512 × 512",
+    "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
   {
     "file": "assets/images/testimonial-learners.webp",

@@ -23,3 +23,6 @@ The first ten image slots are ready for local WebP assets. Copy the ten WebP fil
 
 ## Category artwork
 Extract `Learen-Category-Icons.zip` into the repository root (archive contains `assets/images/`). Four current Featured Categories automatically use the new artwork when present, with original SVG fallback. Four additional assets are reserved. No HTML editing required. Browser visual QA pending.
+
+## Profile artwork
+Extract `Learen-Profile-Portraits.zip` into the project root. Existing course avatars, testimonial avatars and instructor profiles use the six included images automatically. AI-generated portraits are fictional, not images of the existing demo names; replace demo identities and testimonials before production use. Missing assets retain the existing fallback.

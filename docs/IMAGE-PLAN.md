@@ -54,3 +54,14 @@ Eight transparent 384 × 384 WebP illustrations prepared for local extraction in
 - `category-business.webp` — Business & Management (reserved)
 - `category-art-design.webp` — Creative Art & Design (reserved)
 - `category-professional-skills.webp` — Professional Skills (reserved)
+
+## Batch 04 — Profile portraits
+
+Six square WebP portraits (512 × 512) prepared for the existing instructor, course and testimonial image slots. Extract `Learen-Profile-Portraits.zip` into the repository root. The shared image loader reuses matching assets with the existing fallback behavior. These are fictional AI-generated portraits; demo names are retained only as existing filename keys and placeholder content. Replace demo names, testimonials and photos with approved real organizational content before publication.
+
+- `assets/images/portrait-linda-bacote.webp`
+- `assets/images/portrait-jane-cooper.webp`
+- `assets/images/portrait-martin-scorsese.webp`
+- `assets/images/portrait-jessica-hische.webp`
+- `assets/images/portrait-devon-lane.webp`
+- `assets/images/portrait-degrass-tyson.webp`
