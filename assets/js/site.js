@@ -151,3 +151,43 @@ function initLearenMotion() {
   }
 }
 document.addEventListener('DOMContentLoaded', initLearenMotion, { once:true });
+
+
+/* Generated image batches: only request declared assets; retain the local fallback on failure. */
+function initLearenImages() {
+  const prepared = new Set(["hero-trainer.webp","welcome-learner.webp","testimonial-learners.webp","learning-progress.webp","course-python.webp","course-business.webp","course-lifestyle.webp","course-language.webp","course-design.webp","course-science.webp"]);
+  const pending = new Map();
+  const load = (img) => {
+    const path = img.dataset.image;
+    if (!path || img.dataset.ready === 'true' || !prepared.has(path.split('/').pop())) return;
+    if (!/^(?:\.\.\/)?assets\/images\/[a-z0-9-]+\.webp$/.test(path)) return;
+    const url = new URL(path, document.baseURI).href;
+    if (!pending.has(url)) {
+      pending.set(url, new Promise(resolve => {
+        const probe = new Image();
+        probe.onload = () => resolve(true);
+        probe.onerror = () => resolve(false);
+        probe.src = url;
+      }));
+    }
+    pending.get(url).then(ok => {
+      if (!ok || !img.isConnected) return;
+      img.src = path;
+      img.dataset.ready = 'true';
+    });
+  };
+  const images = [...document.querySelectorAll('img[data-image]')];
+  const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      load(entry.target);
+    });
+  }, { rootMargin: '300px 0px' }) : null;
+  images.forEach(img => {
+    if (img.dataset.ready === 'true' || !prepared.has((img.dataset.image || '').split('/').pop())) return;
+    if (!observer || img.getAttribute('loading') !== 'lazy') load(img);
+    else observer.observe(img);
+  });
+}
+document.addEventListener('DOMContentLoaded', initLearenImages, { once: true });
