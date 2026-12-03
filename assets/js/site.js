@@ -191,3 +191,40 @@ function initLearenImages() {
   });
 }
 document.addEventListener('DOMContentLoaded', initLearenImages, { once: true });
+
+
+/* Phase 3: AI category icons. Preserve the original SVG until an asset loads. */
+function initLearenCategoryIcons() {
+  const source = document.querySelector('script[src$="assets/js/site.js"]');
+  if (!source) return;
+  const imageDirectory = new URL('../images/', source.src);
+  const mapping = new Map([["science & research","category-science.webp"],["web development","category-web-development.webp"],["ux/ui design","category-ui-ux.webp"],["music composer","category-music.webp"],["language learning","category-language.webp"],["business & management","category-business.webp"],["creative art & design","category-art-design.webp"],["professional skills","category-professional-skills.webp"]]);
+  const load = (card) => {
+    const title = card.querySelector('h3')?.textContent.trim().toLowerCase();
+    const name = mapping.get(title);
+    const icon = card.querySelector('.icon');
+    if (!name || !icon || icon.querySelector('.category-art')) return;
+    const img = new Image();
+    img.className = 'category-art';
+    img.alt = '';
+    img.width = 384;
+    img.height = 384;
+    img.decoding = 'async';
+    img.onload = () => {
+      if (!icon.isConnected || icon.querySelector('.category-art')) return;
+      icon.append(img);
+      icon.classList.add('category-art-ready');
+    };
+    img.src = new URL(name, imageDirectory).href;
+  };
+  const cards = document.querySelectorAll('.card.category');
+  const observer = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      observer.unobserve(entry.target);
+      load(entry.target);
+    }
+  }, {rootMargin: '250px 0px'}) : null;
+  cards.forEach(card => observer ? observer.observe(card) : load(card));
+}
+document.addEventListener('DOMContentLoaded', initLearenCategoryIcons, {once:true});

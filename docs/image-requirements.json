@@ -5,7 +5,7 @@
     "aspect_ratio": "6:5",
     "recommended_dimensions": "1440 × 1200",
     "concept": "Confident educator in warm yellow or neutral clothing, books or tablet, dark chalkboard backdrop, subject centered for geometric crop.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/welcome-learner.webp",
@@ -13,7 +13,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Smiling adult learner using a laptop in a bright training or library setting, centered, warm natural light.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/course-python.webp",
@@ -21,7 +21,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Technology learners collaborating at a laptop.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/portrait-linda-bacote.webp",
@@ -37,7 +37,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Professional working at a laptop with marketing analytics.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/portrait-jane-cooper.webp",
@@ -53,7 +53,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Two adult learners discussing a tablet and online content.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/portrait-martin-scorsese.webp",
@@ -69,7 +69,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Educator at a whiteboard during an adult language class.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/portrait-jessica-hische.webp",
@@ -85,7 +85,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Creative professional using design tools at a desk.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/portrait-devon-lane.webp",
@@ -101,7 +101,7 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Adult science trainer demonstrating a simple safe laboratory activity.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/portrait-degrass-tyson.webp",
@@ -117,7 +117,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Two adult learners smiling together while holding a tablet, authentic classroom setting, centered subjects.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/news-coding.webp",
@@ -149,7 +149,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Two adult learners focused on a tablet, natural warm light, dark neutral classroom backdrop.",
-    "status": "pending generation"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/hero-alternate.webp",
@@ -278,5 +278,77 @@
     "recommended_dimensions": "1200 × 1200",
     "concept": "Friendly professional learning support advisor at a desk.",
     "status": "pending generation"
+  },
+  {
+    "file": "assets/images/category-science.webp",
+    "description": "Science & Research category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Existing featured category cards"
+  },
+  {
+    "file": "assets/images/category-web-development.webp",
+    "description": "Web Development category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Existing featured category cards"
+  },
+  {
+    "file": "assets/images/category-ui-ux.webp",
+    "description": "UX/UI design category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Existing featured category cards"
+  },
+  {
+    "file": "assets/images/category-music.webp",
+    "description": "Music Composer category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Existing featured category cards"
+  },
+  {
+    "file": "assets/images/category-language.webp",
+    "description": "Language Learning category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Reserved for future category cards"
+  },
+  {
+    "file": "assets/images/category-business.webp",
+    "description": "Business & Management category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Reserved for future category cards"
+  },
+  {
+    "file": "assets/images/category-art-design.webp",
+    "description": "Creative Art & Design category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Reserved for future category cards"
+  },
+  {
+    "file": "assets/images/category-professional-skills.webp",
+    "description": "Professional Skills category illustration",
+    "aspect_ratio": "1:1",
+    "recommended_dimensions": "384 × 384",
+    "concept": "AI-generated transparent illustration in the Learen green/coral palette",
+    "status": "generated; local asset upload pending",
+    "placement": "Reserved for future category cards"
   }
 ]

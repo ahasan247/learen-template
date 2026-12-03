@@ -41,3 +41,16 @@ Phase 1 preserves original Learen colors and uses labeled local placeholder artw
 | `faq-support.webp` | If have Questions you can clarify here | 1:1 | 1200 × 1200 | Friendly professional learning support advisor at a desk. |
 
 Place files under `assets/images/`. Update matching `img[data-image]` elements' `src` to the specified file and add `data-ready="true"` to hide the placeholder label. Hero and organic frames are CSS-based; keep faces away from crop edges. Category/service icons and footer books are original inline SVG or SVG assets; they do not require AI generation. No stock demo images included.
+
+## Category illustration batch
+
+Eight transparent 384 × 384 WebP illustrations prepared for local extraction into `assets/images/`. Existing Featured Categories on Home, Home 2 and the section preview load the first four automatically; the SVG remains as a fallback if the file is missing. The other four are reserved for future cards. The preceding ten hero/course/testimonial assets were confirmed present at the time of this update.
+
+- `category-science.webp` — Science & Research
+- `category-web-development.webp` — Web Development
+- `category-ui-ux.webp` — UX/UI design
+- `category-music.webp` — Music Composer
+- `category-language.webp` — Language Learning (reserved)
+- `category-business.webp` — Business & Management (reserved)
+- `category-art-design.webp` — Creative Art & Design (reserved)
+- `category-professional-skills.webp` — Professional Skills (reserved)

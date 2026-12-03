@@ -20,3 +20,6 @@ Manual browser QA: check homepage at 1440, 768 and 390px; scroll through all sec
 
 ## Generated image integration
 The first ten image slots are ready for local WebP assets. Copy the ten WebP files into `assets/images/` preserving filenames. The shared site script detects these prepared assets, loads them near the viewport and replaces their placeholders after successful loading. Missing assets retain their placeholders. No HTML edits are needed for these ten files. Other image slots remain unchanged. The files themselves must be added separately before the image batch is complete.
+
+## Category artwork
+Extract `Learen-Category-Icons.zip` into the repository root (archive contains `assets/images/`). Four current Featured Categories automatically use the new artwork when present, with original SVG fallback. Four additional assets are reserved. No HTML editing required. Browser visual QA pending.
