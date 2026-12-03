@@ -175,7 +175,9 @@
     "aspect_ratio": "6:5",
     "recommended_dimensions": "1440 × 1200",
     "concept": "Small group of adult learners in a modern classroom; subject centered for collage mask.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "504 × 420",
+    "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
   {
     "file": "assets/images/why-learning.webp",
@@ -183,7 +185,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Group of adult learners participating in a professional training workshop.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "500 × 500",
+    "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
   {
     "file": "assets/images/about-teacher.webp",
@@ -191,7 +195,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Professional trainer mentoring adult learners in a modern training room.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "500 × 500",
+    "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
   {
     "file": "assets/images/services-learning.webp",
@@ -199,7 +205,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Welcoming educational environment with learners and a teacher.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "500 × 500",
+    "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
   {
     "file": "assets/images/services-beginner.webp",
@@ -207,7 +215,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Adult beginner practicing a new skill with an instructor.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "500 × 500",
+    "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
   {
     "file": "assets/images/services-pleasure.webp",
@@ -215,7 +225,9 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "1200 × 1200",
     "concept": "Engaged adult training participants collaborating at a table.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "500 × 500",
+    "note": "AI-generated illustrative learning scene, cropped from a contact sheet; not actual CDIP event photography. Higher-resolution originals may be desirable for large desktop displays."
   },
   {
     "file": "assets/images/gallery-1.webp",
@@ -460,7 +472,7 @@
     "recommended_dimensions": "480 × 480",
     "actual_dimensions": "480 × 480",
     "concept": "AI-generated transparent educational illustration in Learen palette",
-    "status": "generated; local asset upload pending"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/footer-book-stack.webp",
@@ -470,7 +482,7 @@
     "recommended_dimensions": "480 × 480",
     "actual_dimensions": "480 × 480",
     "concept": "AI-generated transparent educational illustration in Learen palette",
-    "status": "generated; local asset upload pending"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/footer-academic.webp",
@@ -480,7 +492,7 @@
     "recommended_dimensions": "480 × 480",
     "actual_dimensions": "480 × 480",
     "concept": "AI-generated transparent educational illustration in Learen palette",
-    "status": "generated; local asset upload pending"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/doodle-flight-path.webp",
@@ -490,7 +502,7 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "AI-generated transparent educational illustration in Learen palette",
-    "status": "generated; local asset upload pending"
+    "status": "available in repository"
   },
   {
     "file": "assets/images/doodle-sparkles.webp",
@@ -500,6 +512,6 @@
     "recommended_dimensions": "320 × 320",
     "actual_dimensions": "320 × 320",
     "concept": "AI-generated transparent educational illustration in Learen palette",
-    "status": "generated; local asset upload pending"
+    "status": "available in repository"
   }
 ]

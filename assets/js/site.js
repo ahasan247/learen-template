@@ -155,7 +155,7 @@ document.addEventListener('DOMContentLoaded', initLearenMotion, { once:true });
 
 /* Generated image batches: only request declared assets; retain the local fallback on failure. */
 function initLearenImages() {
-  const prepared = new Set(["hero-trainer.webp","welcome-learner.webp","testimonial-learners.webp","learning-progress.webp","course-python.webp","course-business.webp","course-lifestyle.webp","course-language.webp","course-design.webp","course-science.webp","portrait-linda-bacote.webp","portrait-jane-cooper.webp","portrait-martin-scorsese.webp","portrait-jessica-hische.webp","portrait-devon-lane.webp","portrait-degrass-tyson.webp","news-coding.webp","news-workshop.webp","news-data-science.webp","faq-support.webp"]);
+  const prepared = new Set(["hero-trainer.webp","welcome-learner.webp","testimonial-learners.webp","learning-progress.webp","course-python.webp","course-business.webp","course-lifestyle.webp","course-language.webp","course-design.webp","course-science.webp","portrait-linda-bacote.webp","portrait-jane-cooper.webp","portrait-martin-scorsese.webp","portrait-jessica-hische.webp","portrait-devon-lane.webp","portrait-degrass-tyson.webp","news-coding.webp","news-workshop.webp","news-data-science.webp","faq-support.webp","hero-alternate.webp","why-learning.webp","about-teacher.webp","services-learning.webp","services-beginner.webp","services-pleasure.webp"]);
   const pending = new Map();
   const load = (img) => {
     const path = img.dataset.image;

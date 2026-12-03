@@ -35,3 +35,6 @@ Extract `Learen-Support-Decor-Assets.zip` into the project root. FAQ and Contact
 
 ## Footer and banner artwork
 Extract `Learen-Footer-Decor-Assets.zip` into the project root. Footer and banner artwork loads automatically when present, with desktop-only placement outside text content. The prior footer SVG fallback remains. Browser visual review is pending.
+
+## Alternative hero, About and Services artwork
+Extract `Learen-About-Services-Images.zip` into the project root. Six existing photo slots load automatically, without HTML changes. Contact-sheet crops are prototype assets; consider higher-resolution individual generations for large hero or desktop displays. Browser visual review remains pending.

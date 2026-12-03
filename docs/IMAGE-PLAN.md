@@ -97,3 +97,14 @@ Extract `Learen-Footer-Decor-Assets.zip` into the project root. Three transparen
 - `assets/images/footer-academic.webp` — Footer right
 - `assets/images/doodle-flight-path.webp` — Page banner left
 - `assets/images/doodle-sparkles.webp` — Page banner right
+
+## Batch 08 — Alternative hero, About and Services photographs
+
+Extract `Learen-About-Services-Images.zip` into the project root. Six WebP photographs are mapped to existing image slots and load through the shared image loader, preserving the original fallback and layout. The alternative hero is 504 × 420; the five other images are 500 × 500. These are contact-sheet crops for the prototype, not full-resolution originals or documentary photographs of actual CDIP activities.
+
+- `assets/images/hero-alternate.webp`
+- `assets/images/why-learning.webp`
+- `assets/images/about-teacher.webp`
+- `assets/images/services-learning.webp`
+- `assets/images/services-beginner.webp`
+- `assets/images/services-pleasure.webp`
