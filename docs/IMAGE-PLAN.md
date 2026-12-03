@@ -65,3 +65,11 @@ Six square WebP portraits (512 × 512) prepared for the existing instructor, cou
 - `assets/images/portrait-jessica-hische.webp`
 - `assets/images/portrait-devon-lane.webp`
 - `assets/images/portrait-degrass-tyson.webp`
+
+## Batch 05 — Blog and latest news images
+
+Three optimized 4:3 WebP images (696 × 522) prepared for existing news cards. Extract `Learen-News-Images.zip` into the project root; the shared image loader displays the matching assets in all existing news cards. The original fallback remains available. These are illustrative AI-generated scenes, not photographs of actual organizational events.
+
+- `assets/images/news-coding.webp`
+- `assets/images/news-workshop.webp`
+- `assets/images/news-data-science.webp`

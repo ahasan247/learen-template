@@ -26,3 +26,6 @@ Extract `Learen-Category-Icons.zip` into the repository root (archive contains `
 
 ## Profile artwork
 Extract `Learen-Profile-Portraits.zip` into the project root. Existing course avatars, testimonial avatars and instructor profiles use the six included images automatically. AI-generated portraits are fictional, not images of the existing demo names; replace demo identities and testimonials before production use. Missing assets retain the existing fallback.
+
+## Blog and latest news artwork
+Extract `Learen-News-Images.zip` into the project root. The three existing news card image slots load the matching WebP files automatically; no HTML edits are needed. AI-generated scenes are illustrative rather than actual event photography.

@@ -29,7 +29,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "512 × 512",
     "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
@@ -47,7 +47,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "512 × 512",
     "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
@@ -65,7 +65,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "512 × 512",
     "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
@@ -83,7 +83,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "512 × 512",
     "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
@@ -101,7 +101,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "512 × 512",
     "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
@@ -119,7 +119,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "512 × 512",
     "concept": "Professional fictional headshot, neutral background, centered face, consistent soft lighting.",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "actual_dimensions": "512 × 512",
     "note": "Fictional AI-generated demo portrait; not a photograph of the named individual."
   },
@@ -137,7 +137,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Students collaborating on a coding exercise at a computer.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "696 × 522",
+    "note": "AI-generated illustrative training scene; not documentation of an actual CDIP event."
   },
   {
     "file": "assets/images/news-workshop.webp",
@@ -145,7 +147,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Two adult professionals working through course materials at a training workshop.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "696 × 522",
+    "note": "AI-generated illustrative training scene; not documentation of an actual CDIP event."
   },
   {
     "file": "assets/images/news-data-science.webp",
@@ -153,7 +157,9 @@
     "aspect_ratio": "4:3",
     "recommended_dimensions": "960 × 720",
     "concept": "Adult instructor explaining data analysis to a colleague in a modern classroom.",
-    "status": "pending generation"
+    "status": "generated; local asset upload pending",
+    "actual_dimensions": "696 × 522",
+    "note": "AI-generated illustrative training scene; not documentation of an actual CDIP event."
   },
   {
     "file": "assets/images/learning-progress.webp",
@@ -297,7 +303,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Existing featured category cards"
   },
   {
@@ -306,7 +312,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Existing featured category cards"
   },
   {
@@ -315,7 +321,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Existing featured category cards"
   },
   {
@@ -324,7 +330,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Existing featured category cards"
   },
   {
@@ -333,7 +339,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Reserved for future category cards"
   },
   {
@@ -342,7 +348,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Reserved for future category cards"
   },
   {
@@ -351,7 +357,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Reserved for future category cards"
   },
   {
@@ -360,7 +366,7 @@
     "aspect_ratio": "1:1",
     "recommended_dimensions": "384 × 384",
     "concept": "AI-generated transparent illustration in the Learen green/coral palette",
-    "status": "generated; local asset upload pending",
+    "status": "available in repository",
     "placement": "Reserved for future category cards"
   }
 ]
